@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+{% load static %}
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title>Stringi</title>
+</head>
+<body>
+    <br><br><br><br>
+    <h1>Циферки</h1> <br><br>
+    <p id="number" style="font-size: 500px; margin:30px">{{n}}</p> <br>
+
+    <div id="count">
+        {% if n > 0 %}
+        <p>Число положительное</p>
+        {% elif n == 0 %}
+        <p>Число равно 0</p>
+        {% else %}
+        <p>Число отрицательное</p>
+        {% endif %}
+    </div>
+</body>
